@@ -1,0 +1,11 @@
+.vscode/
+Frontend/
+Front end/
+website/
+Image/*
+!Image/*.py
+!Image/*_curves.csv
+!Image/*_history.csv
+!Image/all_*.png
+!Image/hair_loss.png
+!Image/hair_score.png
